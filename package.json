@@ -11,7 +11,8 @@
   "author": "branchard",
   "main": "index.js",
   "scripts": {
-    "dev": "webpack-dev-server"
+    "dev": "webpack-dev-server",
+    "test": "tsc --noEmit -p ."
   },
   "devDependencies": {
     "ts-loader": "^3.2.0",
