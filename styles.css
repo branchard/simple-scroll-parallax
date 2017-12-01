@@ -61,3 +61,25 @@ code {
 #page:focus {
 	outline: none;
 }
+
+/* JS parallax (driven by src/index.ts) */
+.parallax {
+	position: relative;
+	z-index: 1; /* Above the layers that CSS parallax sections let bleed out */
+	overflow: hidden;
+	contain: paint; /* Nothing inside can paint outside the section */
+}
+
+.parallax__layer {
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 0; /* Static fallback; the script sizes each layer for its own travel */
+	height: 100%;
+	pointer-events: none;
+	will-change: transform; /* One GPU texture per layer, rasterized once */
+	-webkit-transform: translate3d(0, 0, 0); /* Same promotion for browsers without will-change (Edge, older Safari) */
+	transform: translate3d(0, 0, 0);
+	-webkit-backface-visibility: hidden;
+	backface-visibility: hidden;
+}
