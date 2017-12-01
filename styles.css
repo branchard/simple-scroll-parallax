@@ -83,3 +83,67 @@ code {
 	-webkit-backface-visibility: hidden;
 	backface-visibility: hidden;
 }
+
+.hero {
+	height: 100vh;
+	min-height: 480px;
+}
+
+.hero__sky {
+	background:
+		radial-gradient(circle at 50% 62%, #ffe3b8 0, #ffd29a 3.5%, rgba(255, 170, 120, 0.45) 6%, rgba(255, 140, 110, 0) 24%),
+		linear-gradient(to bottom, #232552 0%, #5b4785 40%, #c9798a 72%, #f4b996 100%);
+}
+
+.hero__far,
+.hero__mid,
+.hero__near {
+	background-repeat: repeat-x;
+	background-position: 50% 100%;
+}
+
+.hero__far {
+	background-image: url(assets/mountains-far.svg);
+	background-size: auto 52%;
+}
+
+.hero__mid {
+	background-image: url(assets/mountains-mid.svg);
+	background-size: auto 40%;
+}
+
+.hero__near {
+	background-image: url(assets/hills-near.svg);
+	background-size: auto 22%;
+}
+
+.hero__title {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-orient: vertical;
+	-ms-flex-direction: column;
+	flex-direction: column;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center;
+	padding: 24vh 24px 0;
+	text-align: center;
+	text-shadow: 0 2px 24px rgba(35, 37, 82, 0.45);
+	pointer-events: auto;
+}
+
+.hero__title .badge {
+	margin-bottom: 1em;
+}
+
+.hero__title h1 {
+	font-size: 40px;
+	font-size: calc(28px + 4vw);
+}
+
+.hero__title p {
+	margin: 0.5em 0 0;
+	font-size: 20px;
+	opacity: 0.85;
+}
