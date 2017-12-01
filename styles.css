@@ -1,0 +1,48 @@
+*, *::before, *::after {
+	box-sizing: border-box;
+}
+
+html {
+	height: 100%;
+	-webkit-text-size-adjust: 100%;
+}
+
+body {
+	height: 100%;
+	margin: 0;
+	overflow: hidden; /* The document itself never scrolls: .page does */
+	background: #1b1d36;
+	color: #e6e4f0;
+	font: 18px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2 {
+	margin: 0;
+	font-weight: 700;
+	line-height: 1.15;
+	letter-spacing: -0.02em;
+}
+
+code {
+	padding: 0.1em 0.35em;
+	border-radius: 3px;
+	background: rgba(255, 255, 255, 0.08);
+	font: 0.85em/1 Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+.badge {
+	display: inline-block;
+	padding: 0.3em 0.7em;
+	border-radius: 2em;
+	background: rgba(255, 255, 255, 0.14);
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	line-height: 1.2;
+	text-shadow: none;
+	text-transform: uppercase;
+	white-space: nowrap;
+	vertical-align: 0.1em;
+}
