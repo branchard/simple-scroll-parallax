@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Démo d'effet parallaxe</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<div id="page" tabindex="-1">
+			<header class="parallax hero" data-parallax>
+				<div class="parallax__layer hero__sky" data-speed="0.9"></div>
+				<div class="parallax__layer hero__far" data-speed="0.65"></div>
+				<div class="parallax__layer hero__title" data-speed="0.5">
+					<span class="badge">JS - translate3d</span>
+					<h1>Démo effet parallaxe</h1>
+					<p>JS et CSS pur avec accélération matérielle</p>
+				</div>
+				<div class="parallax__layer hero__mid" data-speed="0.35"></div>
+				<div class="parallax__layer hero__near" data-speed="0"></div>
+				<div class="hero__hint" aria-hidden="true"></div>
+			</header>
+		</div>
+		<script src="bundle.js"></script>
+	</body>
+</html>
