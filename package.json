@@ -1,0 +1,22 @@
+{
+  "name": "simple-scroll-parallax",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Vanilla JS hardware accelerated parallax effect",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/branchard/simple-scroll-parallax.git"
+  },
+  "license": "UNLICENSED",
+  "author": "branchard",
+  "main": "index.js",
+  "scripts": {
+    "dev": "webpack-dev-server"
+  },
+  "devDependencies": {
+    "ts-loader": "^3.2.0",
+    "typescript": "^2.6.2",
+    "webpack": "^3.8.1",
+    "webpack-dev-server": "^2.9.5"
+  }
+}
