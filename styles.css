@@ -174,3 +174,42 @@ code {
 .content li + li {
 	margin-top: 0.5em;
 }
+
+.band {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center;
+	-webkit-box-pack: center;
+	-ms-flex-pack: center;
+	justify-content: center;
+	height: 75vh;
+	min-height: 360px;
+}
+
+.band__title {
+	position: relative; /* Positioned and after the layers in the DOM, so it stacks above them */
+	padding: 0 24px;
+	text-align: center;
+	text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+}
+
+.band__title h2 {
+	margin-top: 0.4em;
+	font-size: 32px;
+	font-size: calc(22px + 2.5vw);
+}
+
+.night__sky {
+	background-color: #0d0f24;
+	background-image:
+		url(assets/stars.svg),
+		linear-gradient(to bottom, #07081a 0%, #1a1d48 60%, #2c2a5e 100%);
+	background-size: 200px 200px, 100% 100%;
+}
+
+.night__moon {
+	background: radial-gradient(circle at 78% 40%, #fbf4e2 0, #fbf4e2 44px, rgba(251, 244, 226, 0.18) 47px, rgba(251, 244, 226, 0) 150px);
+}
