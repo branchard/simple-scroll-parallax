@@ -153,6 +153,7 @@ code {
 	z-index: 1;
 	padding: 96px 24px;
 	background: #1b1d36;
+	will-change: transform;
 }
 
 .content__inner {
