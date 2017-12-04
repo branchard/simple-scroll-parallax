@@ -175,6 +175,18 @@ code {
 	margin-top: 0.5em;
 }
 
+.footer {
+	padding-top: 48px;
+	padding-bottom: 48px;
+	color: rgba(230, 228, 240, 0.5);
+	font-size: 14px;
+	text-align: center;
+}
+
+.footer p {
+	margin: 0;
+}
+
 .band {
 	display: -webkit-box;
 	display: -ms-flexbox;
