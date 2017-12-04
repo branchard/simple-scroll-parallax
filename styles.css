@@ -213,3 +213,62 @@ code {
 .night__moon {
 	background: radial-gradient(circle at 78% 40%, #fbf4e2 0, #fbf4e2 44px, rgba(251, 244, 226, 0.18) 47px, rgba(251, 244, 226, 0) 150px);
 }
+
+/* CSS parallax (.pband, no JS) */
+.pband {
+	position: relative;
+	z-index: 0;
+	-webkit-transform-style: preserve-3d;
+	transform-style: preserve-3d;
+}
+
+.pband__layer {
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 0;
+	bottom: 0;
+	pointer-events: none;
+}
+
+.pband .band__title {
+	/* In front of the layers, on the z = 0 plane */
+	-webkit-transform: translateZ(0);
+	transform: translateZ(0);
+}
+
+/* IE11 has no preserve-3d and no @supports: it keeps static backgrounds */
+@supports ((transform-style: preserve-3d) or (-webkit-transform-style: preserve-3d)) {
+	.pband__layer {
+		-webkit-transform-origin: 0 50%;
+		transform-origin: 0 50%;
+	}
+
+	.depth-1 {
+		top: calc(-4.1667vh - 1px);
+		bottom: calc(-4.1667vh - 1px);
+		-webkit-transform: translateZ(-50px) scale(1.5);
+		transform: translateZ(-50px) scale(1.5);
+	}
+
+	.depth-2 {
+		top: calc(-6.25vh - 1px);
+		bottom: calc(-6.25vh - 1px);
+		-webkit-transform: translateZ(-100px) scale(2);
+		transform: translateZ(-100px) scale(2);
+	}
+
+	.depth-3 {
+		top: calc(-8.3334vh - 1px);
+		bottom: calc(-8.3334vh - 1px);
+		-webkit-transform: translateZ(-200px) scale(3);
+		transform: translateZ(-200px) scale(3);
+	}
+
+	.depth-4 {
+		top: calc(-9.375vh - 1px);
+		bottom: calc(-9.375vh - 1px);
+		-webkit-transform: translateZ(-300px) scale(4);
+		transform: translateZ(-300px) scale(4);
+	}
+}
