@@ -46,6 +46,39 @@
 					<h2>Zéro JS</h2>
 				</div>
 			</section>
+			<section class="content">
+				<div class="content__inner">
+					<h2>Approche CSS pur (pas de JS)</h2>
+					<p>
+						La page défile dans un conteneur doté de <code>perspective: 100px</code>. Un calque reculé avec
+						<code>translateZ(-100px)</code> parait deux fois plus petit et défile deux fois moins vite :
+						<code>scale(2)</code> lui rend sa taille.
+						À une profondeur <var>d</var>, un calque défile à
+						100 / (100 + <var>d</var>) de lavitesse de la page.
+					</p>
+					<p>
+						Pas d'écouteur de scroll, pas de callback à chaque image : le compositeur s'occupe de tout, même quand
+						le thread principal est occupé. Le resultat est beacoup plus fluide qu'en JS.
+					</p>
+					<p>Les désavantages :</p>
+					<ul>
+						<li>
+							La page doit défiler dans un conteneur et non dans le document.
+						</li>
+						<li>
+							Les calques sont de vrais objets 3D : le plus profond est toujours dessiné derrière, quel que soit
+							l'ordre du DOM.
+						</li>
+						<li>
+							La taille des calques est codée en dur dans le CSS, d'après la hauteur de la section.
+						</li>
+						<li>
+							Les navigateurs sans
+							<code>transform-style: preserve-3d</code> (IE11) affichent des fonds fixes.
+						</li>
+					</ul>
+				</div>
+			</section>
 			<section class="parallax band band--night" data-parallax>
 				<div class="parallax__layer night__sky" data-speed="0.5"></div>
 				<div
