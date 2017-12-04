@@ -147,3 +147,30 @@ code {
 	font-size: 20px;
 	opacity: 0.85;
 }
+
+.content {
+	position: relative;
+	z-index: 1;
+	padding: 96px 24px;
+	background: #1b1d36;
+}
+
+.content__inner {
+	max-width: 680px;
+	margin: 0 auto;
+}
+
+.content h2 {
+	margin-bottom: 0.75em;
+	font-size: 34px;
+}
+
+.content p,
+.content ol,
+.content ul {
+	margin: 0 0 1em;
+}
+
+.content li + li {
+	margin-top: 0.5em;
+}
