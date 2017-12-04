@@ -281,3 +281,18 @@ code {
 		transform: translateZ(-300px) scale(4);
 	}
 }
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+	.hero__hint {
+		-webkit-animation: none;
+		animation: none;
+	}
+
+	.pband__layer.pband__layer {
+		top: 0;
+		bottom: 0;
+		-webkit-transform: none;
+		transform: none;
+	}
+}
