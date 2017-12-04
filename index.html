@@ -49,6 +49,33 @@
 					<h2>Le même ciel en JS</h2>
 				</div>
 			</section>
+			<section class="content">
+				<div class="content__inner">
+					<h2>Approche JS</h2>
+					<ol>
+						<li>
+							Un écouteur de scroll <strong>passif</strong> se contente de programmer un
+							<code>requestAnimationFrame</code>, au plus une fois par image.
+						</li>
+						<li>
+							Les sections hors de l'écran sont entièrement ignorées.
+						</li>
+						<li>
+							<code>transform</code> n'est écrit
+							que s'il a vraiment changé.
+						</li>
+					</ol>
+					<p>
+						Rien n'est lu après une écriture : le navigateur n'a donc jamais à
+						recalculer la mise en page en plein milieu d'une image.
+						Les sections rognent leurs calques et chaque calque a exactement la hauteur qu'il faut pour
+						sa vitesse, pas un pixel de plus : plus un calque est grand, plus sa texture l'est aussi.
+					</p>
+					<p>
+						Ça reste moins fluide que l'approche CSS pur.
+					</p>
+				</div>
+			</section>
 		</div>
 		<script src="bundle.js"></script>
 	</body>
