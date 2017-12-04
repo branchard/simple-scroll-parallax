@@ -214,6 +214,15 @@ code {
 	background: radial-gradient(circle at 78% 40%, #fbf4e2 0, #fbf4e2 44px, rgba(251, 244, 226, 0.18) 47px, rgba(251, 244, 226, 0) 150px);
 }
 
+.ocean__deep {
+	background: linear-gradient(to bottom, #1f6f8b 0%, #134a6e 45%, #0b2647 100%);
+}
+
+.ocean__waves {
+	background-image: url(assets/waves.svg);
+	background-size: 160px 48px;
+}
+
 /* CSS parallax (.pband, no JS) */
 .pband {
 	position: relative;
