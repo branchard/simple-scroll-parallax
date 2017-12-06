@@ -10,7 +10,7 @@ html {
 body {
 	height: 100%;
 	margin: 0;
-	overflow: hidden; /* The document itself never scrolls: .page does */
+	overflow: hidden; /* The document itself never scrolls: #page does */
 	background: #1b1d36;
 	color: #e6e4f0;
 	font: 18px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
