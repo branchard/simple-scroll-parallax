@@ -279,20 +279,6 @@ code {
 		-webkit-transform: translateZ(-100px) scale(2);
 		transform: translateZ(-100px) scale(2);
 	}
-
-	.depth-3 {
-		top: calc(-8.3334vh - 1px);
-		bottom: calc(-8.3334vh - 1px);
-		-webkit-transform: translateZ(-200px) scale(3);
-		transform: translateZ(-200px) scale(3);
-	}
-
-	.depth-4 {
-		top: calc(-9.375vh - 1px);
-		bottom: calc(-9.375vh - 1px);
-		-webkit-transform: translateZ(-300px) scale(4);
-		transform: translateZ(-300px) scale(4);
-	}
 }
 
 /* Reduced motion */
