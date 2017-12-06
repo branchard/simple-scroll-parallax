@@ -297,11 +297,6 @@ code {
 
 /* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
-	.hero__hint {
-		-webkit-animation: none;
-		animation: none;
-	}
-
 	.pband__layer.pband__layer {
 		top: 0;
 		bottom: 0;
