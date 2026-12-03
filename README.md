@@ -15,3 +15,12 @@ npm run dev
 ```
 
 Then open http://localhost:8080.
+
+## Update 2026
+
+This demo is not compatible with recent versions of Node. To run it with Node 8 using FNM:
+
+```
+fnm exec --using=8.9.1 npm i
+fnm exec --using=8.9.1 npm run dev
+```
